@@ -1,0 +1,88 @@
+﻿{
+  "nav": {
+    "about": "À propos",
+    "expertise": "Expertise",
+    "projects": "Projets",
+    "experience": "Parcours",
+    "contact": "Contact",
+    "menu": "Ouvrir le menu",
+    "close": "Fermer le menu"
+  },
+  "hero": {
+    "eyebrow": "Étudiant en Génie Logiciel",
+    "headline": "Créer des logiciels qui résolvent de vrais problèmes.",
+    "sub": "Je conçois et développe des solutions logicielles fiables grâce à l'ingénierie backend, au développement full-stack et à des décisions techniques réfléchies.",
+    "ctaPrimary": "Voir mes projets",
+    "ctaSecondary": "Me contacter",
+    "location": "Tunisie",
+    "availability": "Ouvert pour un projet de fin d'études",
+    "scroll": "Défiler"
+  },
+  "about": {
+    "label": "01 / À propos",
+    "title": "L'ingénierie avec intention.",
+    "p1": "Je suis étudiant en dernière année de génie logiciel à ESPRIT, avec un intérêt marqué pour l'ingénierie backend, le développement full-stack, l'architecture logicielle et l'intégration concrète de l'IA dans des produits réels.",
+    "p2": "Je suis convaincu qu'un bon logiciel commence par la compréhension du problème avant l'écriture du code. Je cherche à construire des solutions fiables, maintenables et fondées sur des décisions techniques claires.",
+    "p3": "J'aborde chaque projet avec un état d'esprit d'ingénieur : apprendre vite, concevoir avec soin et livrer un travail solide.",
+    "focusTitle": "Ce qui guide mon travail",
+    "focus": [
+      "Comprendre le besoin métier avant la solution",
+      "Construire des systèmes fiables et maintenables",
+      "Prendre des décisions techniques délibérées",
+      "Apprentissage continu et rigueur d'ingénierie"
+    ]
+  },
+  "expertise": {
+    "label": "02 / Expertise",
+    "title": "Boîte à outils technique.",
+    "intro": "Technologies et pratiques que j'utilise pour transformer des idées en logiciels concrets.",
+    "categories": {
+      "languages": "Langages",
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "databases": "Bases de données",
+      "devops": "DevOps",
+      "engineering": "Architecture & Ingénierie",
+      "ai": "IA"
+    },
+    "aiNote": "Intégration de l'IA & solutions logicielles intelligentes"
+  },
+  "projects": {
+    "label": "03 / Projets",
+    "title": "Des projets qui comptent.",
+    "intro": "Une sélection de projets où j'ai contribué à des problématiques concrètes en backend, full-stack et systèmes temps réel.",
+    "confidential": "Projet confidentiel — détails présentés à haut niveau.",
+    "problem": "Problème",
+    "contribution": "Ma contribution",
+    "highlights": "Points techniques",
+    "viewCode": "Voir le code",
+    "viewDemo": "Démo",
+    "privateNotice": "Le code source et la démo ne sont pas disponibles publiquement pour ce projet."
+  },
+  "experience": {
+    "label": "04 / Parcours",
+    "title": "Expérience & formation.",
+    "work": "Expérience",
+    "education": "Formation",
+    "certifications": "Certifications"
+  },
+  "contact": {
+    "label": "05 / Contact",
+    "title": "Construisons quelque chose de solide.",
+    "intro": "Je suis ouvert pour un projet de fin d'études. Si mon profil correspond à vos besoins, je serais ravi d'échanger.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Email disponible sur demande",
+    "emailNote": "Ajoutez votre email dans src/data/site.ts pour l'afficher ici.",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadCv": "Télécharger le CV",
+    "cvNote": "CV disponible sur demande",
+    "copy": "Copier",
+    "copied": "Copié"
+  },
+  "footer": {
+    "built": "Conçu et développé par Bilel Khabthani.",
+    "location": "Basé en Tunisie.",
+    "top": "Haut de page"
+  }
+}

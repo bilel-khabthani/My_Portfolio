@@ -1,0 +1,88 @@
+﻿{
+  "nav": {
+    "about": "About",
+    "expertise": "Expertise",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "menu": "Open menu",
+    "close": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "Software Engineering Student",
+    "headline": "Building software that solves real problems.",
+    "sub": "I design and develop reliable software solutions through backend engineering, full-stack development and thoughtful technical decisions.",
+    "ctaPrimary": "Explore My Work",
+    "ctaSecondary": "Let's Connect",
+    "location": "Tunisia",
+    "availability": "Open to an end-of-study project internship",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "label": "01 / About",
+    "title": "Engineering with intent.",
+    "p1": "I'm a final-year Software Engineering student at ESPRIT, focused on backend engineering, full-stack development, software architecture, and the practical integration of AI into real products.",
+    "p2": "I believe good software starts with understanding the problem before writing code. I care about building solutions that are reliable, maintainable, and grounded in clear technical decisions.",
+    "p3": "I approach every project with an engineering mindset: learn fast, design thoughtfully, and ship work that holds up.",
+    "focusTitle": "What drives my work",
+    "focus": [
+      "Understanding the business problem before the solution",
+      "Building reliable, maintainable systems",
+      "Making deliberate technical decisions",
+      "Continuous learning and engineering rigor"
+    ]
+  },
+  "expertise": {
+    "label": "02 / Expertise",
+    "title": "Technical toolkit.",
+    "intro": "Technologies and practices I use to turn ideas into working software.",
+    "categories": {
+      "languages": "Languages",
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "databases": "Databases",
+      "devops": "DevOps",
+      "engineering": "Architecture & Engineering",
+      "ai": "AI"
+    },
+    "aiNote": "AI integration & intelligent software solutions"
+  },
+  "projects": {
+    "label": "03 / Selected Work",
+    "title": "Projects that matter.",
+    "intro": "A selection of projects where I contributed to real problems across backend, full-stack, and real-time systems.",
+    "confidential": "Confidential project — details shared at a high level.",
+    "problem": "Problem",
+    "contribution": "My contribution",
+    "highlights": "Technical highlights",
+    "viewCode": "View code",
+    "viewDemo": "Live demo",
+    "privateNotice": "Source and demo links are not publicly available for this project."
+  },
+  "experience": {
+    "label": "04 / Journey",
+    "title": "Experience & education.",
+    "work": "Experience",
+    "education": "Education",
+    "certifications": "Certifications"
+  },
+  "contact": {
+    "label": "05 / Contact",
+    "title": "Let's build something meaningful.",
+    "intro": "I'm open to an end-of-study project internship. If you think I could be a good fit for your team, I'd be glad to connect.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Email available on request",
+    "emailNote": "Add your email in src/data/site.ts to display it here.",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "downloadCv": "Download CV",
+    "cvNote": "CV available on request",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "footer": {
+    "built": "Designed & built by Bilel Khabthani.",
+    "location": "Based in Tunisia.",
+    "top": "Back to top"
+  }
+}
